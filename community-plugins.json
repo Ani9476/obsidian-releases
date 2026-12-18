@@ -82822,5 +82822,12 @@
     "author": "Haven",
     "description": "Automatically create weekly notes and sync self-hosted Memos with attachment download, image sizing, audio transcription, and link previews. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "baoyx007/obsidian-weekly-memos-sync"
+  },
+  {
+    "id": "finance-plot",
+    "name": "Finance Plot",
+    "author": "阿腻",
+    "description": "绘制财务示意图：时间轴现金流、函数曲线与鼠标交互简图（现值/终值、债券价值等）；SVG 渲染、适配明暗主题、画布卡片可用。Finance sketches: cash-flow timelines, function curves, and freehand mouse-drawn diagrams.",
+    "repo": "Ani9476/obsidian-finance-plot"
   }
 ]
